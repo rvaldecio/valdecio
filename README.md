@@ -1,10 +1,6 @@
 # Olá. Sou Valdécio.
 Professor de Matemática e física e atualmente cursando Bacharel em Tecnologia da Informação.
-<p align="center">
-  <kbd>
-<img src="https://user-images.githubusercontent.com/53429438/106779355-e9cd9e80-666c-11eb-9417-8a4b54441bc6.gif"></img>
-  </kbd>
-</p>
+![Mockup demo](screenshots/pic.jpg)
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
