@@ -1,6 +1,10 @@
 # Olá. Sou Valdécio.
 Professor de Matemática e física e atualmente cursando Bacharel em Tecnologia da Informação.
-(screenshots/pic.jpg)
+
+
+[![Gmail Badge](https://img.shields.io/badge/-{rvaldecio@gmail.com}-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:{SeuEmail})](mailto:{rvaldecio@gmail.com})
+
+![valdecio GitHub stats](https://github-readme-stats.vercel.app/api?username=valdecio&show_icons=true&theme=radical)
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
